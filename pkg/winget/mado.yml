@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.9.0.schema.json
+
+PackageIdentifier: AkiomiKamakura.Mado
+PackageVersion: 0.5.1
+PackageLocale: en-US
+PackageName: Mado
+ShortDescription: A fast Markdown linter written in Rust.
+License: Apache-2.0
+Publisher: Akiomi Kamakura
+ReleaseNotesUrl: https://github.com/akiomik/mado/blob/main/CHANGELOG.md
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: mado.exe
+InstallModes:
+  - silent
+  - silentWithProgress
+UpgradeBehavior: install
+ReleaseDate: 2027-01-02
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/akiomik/mado/releases/download/v0.5.1/mado-Windows-msvc-x86_64.zip
+    InstallerSha256: a86fb5569a95cd58af17758815c43aba997f199c9dac0f97c38b2d37c36b1fc9
+ManifestType: singleton
+ManifestVersion: 1.9.0
